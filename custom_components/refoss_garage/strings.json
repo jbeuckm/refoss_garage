@@ -1,0 +1,56 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Sign in to Refoss",
+        "description": "Your Refoss app login is used once to fetch the device key and list your garage openers. The password is not stored, and the door is then controlled locally on your network.",
+        "data": {
+          "region": "Region",
+          "email": "Email",
+          "password": "Password"
+        }
+      },
+      "mfa": {
+        "title": "Verification code",
+        "description": "Enter the code Refoss sent you.",
+        "data": {
+          "mfa_code": "Code"
+        }
+      },
+      "pick": {
+        "title": "Choose the garage opener",
+        "data": {
+          "device": "Opener"
+        }
+      },
+      "host": {
+        "title": "Opener address",
+        "description": "Local IP address of {name} (MAC {mac}). It was filled in automatically if Home Assistant could find it.",
+        "data": {
+          "host": "IP address"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "Refoss rejected the email or password.",
+      "invalid_mfa": "That code was not accepted.",
+      "cannot_connect": "Could not reach the Refoss cloud.",
+      "cannot_reach_device": "The opener did not answer at that address with this key.",
+      "wrong_device": "A different Refoss device answered at that address."
+    },
+    "abort": {
+      "no_devices": "No garage door openers were found on this Refoss account.",
+      "already_configured": "This opener is already set up."
+    }
+  },
+  "selector": {
+    "region": {
+      "options": {
+        "auto": "Automatic",
+        "us": "United States",
+        "eu": "Europe",
+        "ap": "Asia-Pacific"
+      }
+    }
+  }
+}
